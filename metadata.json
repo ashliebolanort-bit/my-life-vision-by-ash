@@ -1,0 +1,6 @@
+{
+  "name": "My Life Vision by Ash",
+  "description": "Organiza tus manifestaciones ideales, configura recordatorios diarios y escribe en tu diario de gratitud con afirmaciones por hora.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
